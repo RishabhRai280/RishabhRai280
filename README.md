@@ -3,8 +3,8 @@
 Software Engineering (Sem VII, MITAOE Pune · Cloud Native DevOps).
 I build backend services, cloud-native tooling, and native macOS utilities.
 
-**Focus:** Backend · Java / Spring Boot · Cloud & DevOps · Systems
-**Stack:** C++17/20 · Java · Python · Swift · Docker · Kubernetes · Terraform · AWS
+**Focus:** Backend · Cloud & DevOps · Systems
+**Stack:** C++17/20 · TypeScript · Swift · Docker · Kubernetes · Terraform · AWS
 
 ---
 
