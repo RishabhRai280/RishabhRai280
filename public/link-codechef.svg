@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="142" height="36" viewBox="0 0 142 36" fill="none">
+  <rect x="0.5" y="0.5" width="141" height="35" rx="8" fill="#0d1117" stroke="#21262d"/>
+  <polyline points="19,14 15.5,18 19,22" stroke="#8b949e" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/>
+  <polyline points="25,14 28.5,18 25,22" stroke="#8b949e" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="38" y="22" fill="#e6edf3" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12">CodeChef</text>
+  <text x="126" y="22" text-anchor="end" fill="#484f58" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11">↗</text>
+</svg>
