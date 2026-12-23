@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="190" viewBox="0 0 880 190" fill="none">
+  <style>
+    .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+    .sans { font-family: -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Helvetica, Arial, sans-serif; }
+    @keyframes draw { 0% { stroke-dashoffset: 380; } 55% { stroke-dashoffset: 0; } 100% { stroke-dashoffset: -380; } }
+    @keyframes pulse { 0%, 100% { opacity: 0.35; } 50% { opacity: 1; } }
+    @keyframes bar1 { 0%, 100% { width: 138px; } 50% { width: 158px; } }
+    @keyframes bar2 { 0%, 100% { width: 112px; } 50% { width: 134px; } }
+    @keyframes bar3 { 0%, 100% { width: 92px; } 50% { width: 118px; } }
+    .trace { stroke-dasharray: 120 260; animation: draw 4.8s ease-in-out infinite; }
+    .dot { animation: pulse 2s ease-in-out infinite; }
+    .b1 { animation: bar1 5s ease-in-out infinite; }
+    .b2 { animation: bar2 4.4s ease-in-out infinite; }
+    .b3 { animation: bar3 5.6s ease-in-out infinite; }
+  </style>
+
+  <!-- Card 1: Currently -->
+  <g>
+    <rect x="0.5" y="0.5" width="281" height="189" rx="12" fill="#0d1117" stroke="#21262d"/>
+    <circle cx="24" cy="28" r="3.5" fill="#3fb950" class="dot"/>
+    <text x="36" y="32" fill="#6e7681" font-size="11" class="mono">CURRENTLY</text>
+
+    <text x="22" y="66" fill="#f0f6fc" font-size="15" font-weight="600" class="sans">Building &amp; Learning</text>
+    <text x="22" y="94" fill="#8b949e" font-size="12" class="mono">→ C++17/20 &amp; DSA</text>
+    <text x="22" y="118" fill="#8b949e" font-size="12" class="mono">→ AWS &amp; cloud-native infra</text>
+    <text x="22" y="142" fill="#8b949e" font-size="12" class="mono">→ Native macOS utilities</text>
+    <text x="22" y="166" fill="#6e7681" font-size="11.5" class="mono">→ OSS PRs &amp; benchmarks</text>
+  </g>
+
+  <!-- Card 2: Core Stack -->
+  <g transform="translate(299, 0)">
+    <rect x="0.5" y="0.5" width="281" height="189" rx="12" fill="#0d1117" stroke="#21262d"/>
+    <text x="22" y="32" fill="#6e7681" font-size="11" class="mono">CORE STACK</text>
+
+    <!-- Row 1 -->
+    <rect x="22" y="52" width="76" height="28" rx="6" fill="#161b22" stroke="#30363d"/>
+    <text x="60" y="70" text-anchor="middle" fill="#e6edf3" font-size="11.5" class="mono">C++17/20</text>
+    <rect x="106" y="52" width="90" height="28" rx="6" fill="#161b22" stroke="#30363d"/>
+    <text x="151" y="70" text-anchor="middle" fill="#e6edf3" font-size="11.5" class="mono">TypeScript</text>
+    <rect x="204" y="52" width="55" height="28" rx="6" fill="#161b22" stroke="#30363d"/>
+    <text x="231.5" y="70" text-anchor="middle" fill="#e6edf3" font-size="11.5" class="mono">Swift</text>
+
+    <!-- Row 2 -->
+    <rect x="22" y="90" width="54" height="28" rx="6" fill="#161b22" stroke="#30363d"/>
+    <text x="49" y="108" text-anchor="middle" fill="#c9d1d9" font-size="11.5" class="mono">AWS</text>
+    <rect x="84" y="90" width="66" height="28" rx="6" fill="#161b22" stroke="#30363d"/>
+    <text x="117" y="108" text-anchor="middle" fill="#c9d1d9" font-size="11.5" class="mono">Docker</text>
+    <rect x="158" y="90" width="101" height="28" rx="6" fill="#161b22" stroke="#30363d"/>
+    <text x="208.5" y="108" text-anchor="middle" fill="#c9d1d9" font-size="11.5" class="mono">Kubernetes</text>
+
+    <!-- Row 3 -->
+    <rect x="22" y="128" width="84" height="28" rx="6" fill="#161b22" stroke="#30363d"/>
+    <text x="64" y="146" text-anchor="middle" fill="#8b949e" font-size="11.5" class="mono">Terraform</text>
+    <rect x="114" y="128" width="62" height="28" rx="6" fill="#161b22" stroke="#30363d"/>
+    <text x="145" y="146" text-anchor="middle" fill="#8b949e" font-size="11.5" class="mono">Linux</text>
+    <rect x="184" y="128" width="75" height="28" rx="6" fill="#161b22" stroke="#30363d"/>
+    <text x="221.5" y="146" text-anchor="middle" fill="#8b949e" font-size="11.5" class="mono">Next.js</text>
+  </g>
+
+  <!-- Card 3: Live Telemetry / Focus Bars -->
+  <g transform="translate(598, 0)">
+    <rect x="0.5" y="0.5" width="281" height="189" rx="12" fill="#0d1117" stroke="#21262d"/>
+    <text x="22" y="32" fill="#6e7681" font-size="11" class="mono">SIGNAL</text>
+
+    <!-- Subtle animated oscilloscope trace -->
+    <path d="M 22 68 L 58 68 L 70 50 L 82 82 L 96 58 L 108 68 L 146 68 L 158 54 L 168 78 L 180 68 L 258 68" stroke="#21262d" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <path class="trace" d="M 22 68 L 58 68 L 70 50 L 82 82 L 96 58 L 108 68 L 146 68 L 158 54 L 168 78 L 180 68 L 258 68" stroke="#58a6ff" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+
+    <!-- Minimal animated focus meters -->
+    <text x="22" y="106" fill="#6e7681" font-size="10.5" class="mono">systems</text>
+    <rect x="86" y="98" width="172" height="6" rx="3" fill="#161b22"/>
+    <rect class="b1" x="86" y="98" width="142" height="6" rx="3" fill="#e6edf3" opacity="0.85"/>
+
+    <text x="22" y="130" fill="#6e7681" font-size="10.5" class="mono">cloud</text>
+    <rect x="86" y="122" width="172" height="6" rx="3" fill="#161b22"/>
+    <rect class="b2" x="86" y="122" width="120" height="6" rx="3" fill="#58a6ff" opacity="0.85"/>
+
+    <text x="22" y="154" fill="#6e7681" font-size="10.5" class="mono">macos</text>
+    <rect x="86" y="146" width="172" height="6" rx="3" fill="#161b22"/>
+    <rect class="b3" x="86" y="146" width="102" height="6" rx="3" fill="#8b949e" opacity="0.8"/>
+
+    <text x="22" y="176" fill="#484f58" font-size="10.5" class="mono">pune · remote / onsite</text>
+  </g>
+</svg>
