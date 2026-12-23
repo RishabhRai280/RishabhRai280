@@ -56,42 +56,46 @@
 <table align="center" style="border: none; border-collapse: collapse; width: 100%;">
   <tr style="border: none;">
     <td align="center" width="50%" style="border: none; padding: 10px;">
-      <a href="https://rishabhrai280.github.io/RetroVault/" target="_blank">
-        <img src="https://s.wordpress.com/mshots/v1/https%3A%2F%2Frishabhrai280.github.io%2FRetroVault%2F?w=400" alt="RetroVault Screenshot" style="border-radius: 8px; width: 100%; max-width: 400px; transition: transform 0.3s;" onmouseover="this.style.transform='scale(1.05)'" onmouseout="this.style.transform='scale(1)'">
+      <a href="https://github.com/RishabhRai280/airpulse-mac" target="_blank">
+        <img src="https://raw.githubusercontent.com/RishabhRai280/airpulse-mac/main/docs/assets/overview.png" alt="AirPulse macOS Overview" style="border-radius: 8px; width: 100%; max-width: 400px;">
       </a>
       <br /><br />
-      <strong>RetroVault Emulator</strong>
+      <strong><a href="https://github.com/RishabhRai280/airpulse-mac">airpulse-mac</a></strong>
       <br />
-      <sub>High-performance, local-first retro game emulator processing ROMs entirely in-browser with zero latency.</sub>
+      <sub>Native macOS menu bar app for Wi-Fi telemetry, diagnostics, channel analysis, and DNS security (SwiftUI).</sub>
     </td>
     <td align="center" width="50%" style="border: none; padding: 10px;">
-      <a href="https://flashbooth.pages.dev/" target="_blank">
-        <img src="https://s.wordpress.com/mshots/v1/https%3A%2F%2Fflashbooth.pages.dev%2F?w=400" alt="FlashBack Screenshot" style="border-radius: 8px; width: 100%; max-width: 400px; transition: transform 0.3s;" onmouseover="this.style.transform='scale(1.05)'" onmouseout="this.style.transform='scale(1)'">
+      <a href="https://github.com/RishabhRai280/retrovault" target="_blank">
+        <img src="https://s.wordpress.com/mshots/v1/https%3A%2F%2Frishabhrai280.github.io%2Fretrovault%2F?w=400" alt="RetroVault Screenshot" style="border-radius: 8px; width: 100%; max-width: 400px;">
       </a>
       <br /><br />
-      <strong>FlashBack Booth</strong>
+      <strong><a href="https://github.com/RishabhRai280/retrovault">retrovault</a></strong>
       <br />
-      <sub>Hyper-realistic virtual photo-booth architected with Next.js and XState for complex state-driven interactions.</sub>
+      <sub>Local-first browser retro emulator (GBA, SNES, NES) with zero-upload ROM storage.</sub>
     </td>
   </tr>
   <tr style="border: none;">
     <td align="center" width="50%" style="border: none; padding: 10px;">
-      <a href="https://rishabhrai.is-a.dev" target="_blank">
-        <img src="https://s.wordpress.com/mshots/v1/https%3A%2F%2Frishabhrai.is-a.dev%2F?w=400" alt="Portfolio Screenshot" style="border-radius: 8px; width: 100%; max-width: 400px; transition: transform 0.3s;" onmouseover="this.style.transform='scale(1.05)'" onmouseout="this.style.transform='scale(1)'">
-      </a>
-      <br /><br />
-      <strong>Portfolio</strong>
+      <a href="https://github.com/RishabhRai280/clinassist" target="_blank"><strong>clinassist</strong></a>
       <br />
-      <sub>Refined showcase of high-performance web experiences built with Next.js 15, Framer Motion, and Tailwind CSS 4.</sub>
+      <sub>Clinical documentation platform built with Next.js, FastAPI, FHIR R4, and real-time transcription.</sub>
     </td>
     <td align="center" width="50%" style="border: none; padding: 10px;">
-      <a href="https://youtube-playlist-progress.pages.dev/" target="_blank">
-        <img src="https://s.wordpress.com/mshots/v1/https%3A%2F%2Frishabhrai280.github.io%2Fyoutube-playlist-progress-site%2F?w=400" alt="YouTube Progress Screenshot" style="border-radius: 8px; width: 100%; max-width: 400px; transition: transform 0.3s;" onmouseover="this.style.transform='scale(1.05)'" onmouseout="this.style.transform='scale(1)'">
-      </a>
-      <br /><br />
-      <strong>YouTube Playlist Progress</strong>
+      <a href="https://github.com/RishabhRai280/repovision" target="_blank"><strong>repovision</strong></a>
       <br />
-      <sub>Feature-rich Chrome Extension to track learning progress, take notes, and visualize analytics on YouTube.</sub>
+      <sub>Git analytics platform built with Svelte 5 for codebase health, bus factor, and contributor velocity.</sub>
+    </td>
+  </tr>
+  <tr style="border: none;">
+    <td align="center" width="50%" style="border: none; padding: 10px;">
+      <a href="https://github.com/RishabhRai280/nagar-sewak" target="_blank"><strong>nagar-sewak</strong></a>
+      <br />
+      <sub>Civic engagement platform connecting citizens, authorities, and contractors (Next.js, Spring Boot, Kubernetes).</sub>
+    </td>
+    <td align="center" width="50%" style="border: none; padding: 10px;">
+      <a href="https://github.com/RishabhRai280/delivery-optimizer-cpp" target="_blank"><strong>delivery-optimizer-cpp</strong></a>
+      <br />
+      <sub>C++ delivery route optimizer using Haversine distance and region-based grouping.</sub>
     </td>
   </tr>
 </table>
