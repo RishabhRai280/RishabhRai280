@@ -1,69 +1,86 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="880" height="200" viewBox="0 0 880 200" fill="none">
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="210" viewBox="0 0 880 210" fill="none">
   <style>
     .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
     .sans { font-family: -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Helvetica, Arial, sans-serif; }
-    @keyframes blink { 0%, 49% { opacity: 1; } 50%, 100% { opacity: 0; } }
-    @keyframes pulse { 0%, 100% { opacity: 0.35; r: 3; } 50% { opacity: 1; r: 4; } }
-    @keyframes sweep { 0% { transform: translateX(-220px); opacity: 0; } 20% { opacity: 0.6; } 80% { opacity: 0.6; } 100% { transform: translateX(920px); opacity: 0; } }
-    .cursor { animation: blink 1.1s step-end infinite; }
-    .dot { animation: pulse 2.4s ease-in-out infinite; }
-    .beam { animation: sweep 5.5s linear infinite; }
+    @keyframes blink { 0%, 48% { opacity: 1; } 50%, 100% { opacity: 0; } }
+    @keyframes pulse { 0%, 100% { opacity: 0.4; } 50% { opacity: 1; } }
+    @keyframes sweep { 0% { transform: translateX(-260px); opacity: 0; } 18% { opacity: 0.7; } 82% { opacity: 0.7; } 100% { transform: translateX(920px); opacity: 0; } }
+    @keyframes wave { 0% { stroke-dashoffset: 0; } 100% { stroke-dashoffset: -160; } }
+    .cursor { animation: blink 1.05s step-end infinite; }
+    .dot { animation: pulse 2.2s ease-in-out infinite; }
+    .beam { animation: sweep 5.2s linear infinite; }
+    .wave { stroke-dasharray: 8 8; animation: wave 6s linear infinite; }
   </style>
 
   <defs>
-    <linearGradient id="bg" x1="0" y1="0" x2="880" y2="200" gradientUnits="userSpaceOnUse">
+    <radialGradient id="glow" cx="18%" cy="62%" r="52%">
+      <stop offset="0%" stop-color="#58a6ff" stop-opacity="0.10"/>
+      <stop offset="100%" stop-color="#0d1117" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="bg" x1="0" y1="0" x2="880" y2="210" gradientUnits="userSpaceOnUse">
       <stop offset="0%" stop-color="#0d1117"/>
-      <stop offset="100%" stop-color="#0a0d12"/>
+      <stop offset="100%" stop-color="#090c11"/>
     </linearGradient>
     <linearGradient id="lineFade" x1="0" y1="0" x2="880" y2="0" gradientUnits="userSpaceOnUse">
       <stop offset="0%" stop-color="#30363d" stop-opacity="0"/>
-      <stop offset="15%" stop-color="#30363d" stop-opacity="0.9"/>
-      <stop offset="85%" stop-color="#30363d" stop-opacity="0.9"/>
+      <stop offset="15%" stop-color="#30363d" stop-opacity="0.85"/>
+      <stop offset="85%" stop-color="#30363d" stop-opacity="0.85"/>
       <stop offset="100%" stop-color="#30363d" stop-opacity="0"/>
     </linearGradient>
-    <linearGradient id="beamGrad" x1="0" y1="0" x2="220" y2="0" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#e6edf3" stop-opacity="0"/>
-      <stop offset="50%" stop-color="#e6edf3" stop-opacity="0.45"/>
-      <stop offset="100%" stop-color="#e6edf3" stop-opacity="0"/>
+    <linearGradient id="beamGrad" x1="0" y1="0" x2="240" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#58a6ff" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#e6edf3" stop-opacity="0.65"/>
+      <stop offset="100%" stop-color="#58a6ff" stop-opacity="0"/>
     </linearGradient>
-    <clipPath id="clip">
-      <rect width="880" height="200" rx="10"/>
-    </clipPath>
+    <clipPath id="clip"><rect width="880" height="210" rx="12"/></clipPath>
   </defs>
 
   <g clip-path="url(#clip)">
-    <!-- Seamless GitHub-dark surface -->
-    <rect width="880" height="200" rx="10" fill="url(#bg)"/>
+    <rect width="880" height="210" rx="12" fill="url(#bg)"/>
+    <rect width="880" height="210" rx="12" fill="url(#glow)"/>
 
-    <!-- Subtle top window chrome -->
-    <circle cx="28" cy="24" r="4" fill="#30363d"/>
-    <circle cx="44" cy="24" r="4" fill="#30363d"/>
-    <circle cx="60" cy="24" r="4" fill="#30363d"/>
+    <!-- Subtle dotted engineering grid -->
+    <g fill="#21262d" opacity="0.55">
+      <circle cx="80" cy="76" r="1"/><circle cx="160" cy="76" r="1"/><circle cx="240" cy="76" r="1"/><circle cx="320" cy="76" r="1"/><circle cx="400" cy="76" r="1"/><circle cx="480" cy="76" r="1"/><circle cx="560" cy="76" r="1"/><circle cx="640" cy="76" r="1"/><circle cx="720" cy="76" r="1"/><circle cx="800" cy="76" r="1"/>
+      <circle cx="80" cy="126" r="1"/><circle cx="160" cy="126" r="1"/><circle cx="240" cy="126" r="1"/><circle cx="320" cy="126" r="1"/><circle cx="400" cy="126" r="1"/><circle cx="480" cy="126" r="1"/><circle cx="560" cy="126" r="1"/><circle cx="640" cy="126" r="1"/><circle cx="720" cy="126" r="1"/><circle cx="800" cy="126" r="1"/>
+      <circle cx="80" cy="176" r="1"/><circle cx="160" cy="176" r="1"/><circle cx="240" cy="176" r="1"/><circle cx="320" cy="176" r="1"/><circle cx="400" cy="176" r="1"/><circle cx="480" cy="176" r="1"/><circle cx="560" cy="176" r="1"/><circle cx="640" cy="176" r="1"/><circle cx="720" cy="176" r="1"/><circle cx="800" cy="176" r="1"/>
+    </g>
+
+    <!-- Window chrome -->
+    <circle cx="28" cy="24" r="4.5" fill="#30363d"/>
+    <circle cx="44" cy="24" r="4.5" fill="#30363d"/>
+    <circle cx="60" cy="24" r="4.5" fill="#30363d"/>
     <text x="440" y="28" text-anchor="middle" fill="#6e7681" font-size="11.5" class="mono">rishabh@pune — ~/systems</text>
-    <circle cx="842" cy="24" r="3" fill="#3fb950" class="dot"/>
-    <text x="832" y="28" text-anchor="end" fill="#6e7681" font-size="10.5" class="mono">open to work</text>
+    <circle cx="846" cy="24" r="3.5" fill="#3fb950" class="dot"/>
+    <text x="834" y="28" text-anchor="end" fill="#8b949e" font-size="11" class="mono">open to work</text>
 
-    <!-- Subtle divider + animated light sweep -->
-    <rect x="0" y="42" width="880" height="1" fill="url(#lineFade)"/>
-    <rect class="beam" x="0" y="42" width="220" height="1" fill="url(#beamGrad)"/>
+    <!-- Divider + sweeping highlight -->
+    <rect x="0" y="44" width="880" height="1" fill="url(#lineFade)"/>
+    <rect class="beam" x="0" y="44" width="240" height="1" fill="url(#beamGrad)"/>
 
-    <!-- Prompt -->
-    <text x="36" y="80" fill="#6e7681" font-size="13" class="mono">$</text>
-    <text x="54" y="80" fill="#c9d1d9" font-size="13" class="mono">whoami</text>
+    <!-- Left identity block -->
+    <text x="40" y="84" fill="#6e7681" font-size="13" class="mono">$ whoami</text>
+    <text x="40" y="132" fill="#f0f6fc" font-size="40" font-weight="600" letter-spacing="-1.1" class="sans">Rishabh Rai</text>
+    <rect x="262" y="101" width="3" height="34" rx="1.5" fill="#58a6ff" class="cursor"/>
+    <text x="40" y="164" fill="#8b949e" font-size="14" class="mono">backend  ·  cloud &amp; devops  ·  systems  ·  macOS</text>
 
-    <!-- Name -->
-    <text x="36" y="122" fill="#f0f6fc" font-size="34" font-weight="600" letter-spacing="-0.8" class="sans">Rishabh Rai</text>
-    <rect x="234" y="96" width="11" height="28" rx="1.5" fill="#e6edf3" class="cursor"/>
+    <!-- Right aligned specs (proper two-column alignment) -->
+    <rect x="530" y="76" width="1" height="100" fill="#21262d"/>
+    <text x="556" y="96" fill="#484f58" font-size="11.5" class="mono">edu</text>
+    <text x="616" y="96" fill="#c9d1d9" font-size="11.5" class="mono">MITAOE Pune · Sem VII</text>
 
-    <!-- Subtitle -->
-    <text x="36" y="152" fill="#8b949e" font-size="13.5" class="mono">backend · cloud &amp; devops · systems · macOS</text>
+    <text x="556" y="120" fill="#484f58" font-size="11.5" class="mono">lang</text>
+    <text x="616" y="120" fill="#c9d1d9" font-size="11.5" class="mono">C++17/20 · TS · Swift</text>
 
-    <!-- Minimal right-side terminal specs -->
-    <text x="844" y="102" text-anchor="end" fill="#6e7681" font-size="11.5" class="mono">edu     MITAOE Pune (Sem VII)</text>
-    <text x="844" y="124" text-anchor="end" fill="#6e7681" font-size="11.5" class="mono">lang    C++17/20 · TS · Swift</text>
-    <text x="844" y="146" text-anchor="end" fill="#6e7681" font-size="11.5" class="mono">infra   AWS · Docker · K8s · TF</text>
-    <text x="844" y="168" text-anchor="end" fill="#484f58" font-size="11" class="mono">focus   open-source &amp; systems</text>
+    <text x="556" y="144" fill="#484f58" font-size="11.5" class="mono">infra</text>
+    <text x="616" y="144" fill="#c9d1d9" font-size="11.5" class="mono">AWS · Docker · K8s · TF</text>
+
+    <text x="556" y="168" fill="#484f58" font-size="11.5" class="mono">focus</text>
+    <text x="616" y="168" fill="#8b949e" font-size="11.5" class="mono">open-source &amp; systems</text>
+
+    <!-- Subtle animated bottom telemetry trace -->
+    <path class="wave" d="M 0 198 L 880 198" stroke="#21262d" stroke-width="1"/>
   </g>
 
-  <rect x="0.5" y="0.5" width="879" height="199" rx="9.5" stroke="#21262d"/>
+  <rect x="0.5" y="0.5" width="879" height="209" rx="11.5" stroke="#21262d"/>
 </svg>
